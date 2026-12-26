@@ -1,0 +1,50 @@
+tap "blackmann/brew"
+tap "gcenx/wine", trusted: { casks: ["game-porting-toolkit"] }
+tap "josejuanqm/tap", trusted: { casks: ["docky"] }
+tap "pls-rs/pls"
+# Zstandard is a real-time compression algorithm
+brew "zstd"
+# Object-file caching compiler wrapper
+brew "ccache"
+# Formatting tools for C, C++, Obj-C, Java, JavaScript, TypeScript
+brew "clang-format"
+# Cross-platform make
+brew "cmake"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
+# SDL2 compatibility layer that uses SDL3 behind the scenes
+brew "sdl2-compat"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+# GitHub command-line tool
+brew "gh"
+# Tools and libraries to manipulate images in select formats
+brew "imagemagick"
+# Library for command-line editing
+brew "readline"
+# Next-gen compiler infrastructure
+brew "llvm"
+# Keep your Mac's application settings in sync
+brew "mackup"
+# Small build system for use with gyp or CMake
+brew "ninja"
+# Open-source, cross-platform JavaScript runtime environment
+brew "node", link: false
+# Package compiler and linker metadata toolkit
+brew "pkgconf"
+# Work with series of patches
+brew "quilt"
+# Develop and deploy code with zero configuration
+brew "railway"
+# Simple and easy-to-use library to learn videogames programming
+brew "raylib"
+# Fast and accurate code counter with complexity and COCOMO estimates
+brew "scc"
+# Performing reflection and disassembling SPIR-V
+brew "spirv-cross", link: false
+# C++ Library Manager
+brew "vcpkg"
+# General-purpose lossless data-compression library
+brew "zlib"
+# Fish-like fast/unobtrusive autosuggestions for zsh
+brew "zsh-autosuggestions"
